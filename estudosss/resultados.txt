@@ -1,0 +1,3 @@
+Nome: Joao, Idade: 25, Cidade: Juina-MG
+Nome: Maria, Idade: 30, Cidade: matheuslandia-FN
+Nome: Carlos, Idade: 22, Cidade: caixias-SP
